@@ -1,0 +1,179 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Card */
+.profile-card {
+    width: 100%;
+    max-width: 500px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+.profile-header {
+    background: linear-gradient(to right, #0f766e, #065f46);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.profile-image {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.profile-header h1 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+.profile-header p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+/* Sections */
+.skills-section,
+.progress-section {
+    padding: 25px;
+}
+
+.skills-section h2,
+.progress-section h2 {
+    margin-bottom: 18px;
+    color: #0f766e;
+}
+
+/* Skills */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+.skills-list li {
+    background-color: #d1fae5;
+    color: #065f46;
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.skills-list li:hover {
+    background-color: #0f766e;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+thead {
+    background-color: #d1fae5;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr {
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background-color: #f0fdf4;
+}
+
+.completed {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.learning {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.practising {
+    color: #7c3aed;
+    font-weight: bold;
+}
+
+/* Footer */
+.profile-footer {
+    background-color: #065f46;
+    padding: 20px;
+    text-align: center;
+}
+
+.profile-footer nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.profile-footer a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.profile-footer a:hover {
+    text-decoration: underline;
+    color: #d1fae5;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .profile-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .skills-list {
+        gap: 8px;
+    }
+
+    .skills-list li {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    th,
+    td {
+        font-size: 14px;
+    }
+}
